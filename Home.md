@@ -281,7 +281,7 @@ The application will be accessible at http://127.0.0.1:8000/.
 Access Django Admin:
 Navigate to http://127.0.0.1:8000/admin/ and log in with the superuser credentials you created. Here, you can manage Users, Employees, Leave Requests, Performance Reviews, Attendance, Payslips, and Notifications.
 
-Admin Portal
+Admin Portal 
 Log in as a superuser or a staff user.
 
 Access the Admin Dashboard via the navigation bar.
@@ -338,6 +338,3 @@ Internationalization (i18n): Support multiple languages.
 
 Contributing
 Contributions are welcome! Please feel free to fork the repository, open issues, and submit pull requests.
-
-License
-This project is licensed under the MIT License - see the LICENSE file for details.
